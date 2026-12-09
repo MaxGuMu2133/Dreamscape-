@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10152f">
+  <title>DREAMSCAPE: Echoes of the Forgotten — Beta 1.1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <header class="topbar"><span class="brand">✦ DREAMSCAPE</span><span class="version">BETA 1.1 · CBT</span></header>
+
+  <section id="menu" class="screen">
+    <img class="logo" src="assets/images/logo.png" alt="DREAMSCAPE">
+    <p class="tagline">Some memories are better left asleep.</p>
+    <div class="menu-buttons">
+      <button id="newGame">เริ่มเกมใหม่</button>
+      <button id="continueGame">เล่นต่อ</button>
+      <button id="levelSelect">เลือกด่าน</button>
+      <button id="settingsBtn">ตั้งค่า</button>
+      <button id="creditsBtn" class="secondary">เครดิต</button>
+    </div>
+    <p class="hint">WASD / ลูกศร เดิน · Space กระโดด · E เปลี่ยนโลก · J / F ปล่อยพลัง</p>
+  </section>
+
+  <section id="gameScreen" class="hidden">
+    <div class="game-wrap">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div class="hud">
+        <div class="hud-left"><span id="hearts">♥ ♥ ♥</span><span id="levelName">WORLD 01</span></div>
+        <div class="hud-right"><span>✧ <b id="shards">0</b>/3</span><span id="phaseLabel">DREAM</span></div>
+      </div>
+      <div id="toast" class="toast"></div>
+      <div class="touch-controls">
+        <div class="move-controls">
+          <button data-control="left">◀</button><button data-control="right">▶</button>
+        </div>
+        <div class="action-controls">
+          <button data-control="shift">E</button><button data-control="attack">✧</button><button data-control="jump">▲</button>
+        </div>
+      </div>
+      <button id="pauseBtn" class="pause">Ⅱ</button>
+    </div>
+    <div class="underbar">
+      <span>← → เดิน　 SPACE กระโดด　 E เปลี่ยนโลก　 J / F ปล่อยพลัง</span>
+      <button id="backMenu">กลับเมนู</button>
+    </div>
+  </section>
+
+  <section id="pauseScreen" class="modal hidden"><div class="panel">
+    <h2>หยุดพักความฝัน</h2><button id="resumeBtn">เล่นต่อ</button><button id="pauseMenu" class="secondary">กลับเมนู</button>
+  </div></section>
+
+  <section id="levelScreen" class="modal hidden"><div class="panel">
+    <h2>เลือกความทรงจำ</h2><div id="levelButtons" class="level-buttons"></div><button id="levelBack" class="secondary">กลับ</button>
+  </div></section>
+
+  <section id="settingsScreen" class="modal hidden"><div class="panel">
+    <h2>ตั้งค่า</h2>
+    <label class="setting"><span>เปิดเสียง</span><input type="checkbox" id="soundToggle" checked></label>
+    <label class="setting"><span>ความยาก</span><select id="difficulty"><option value="normal">ปกติ</option><option value="relaxed">ผ่อนคลาย</option></select></label>
+    <button id="settingsBack">กลับ</button>
+  </div></section>
+
+  <section id="creditsScreen" class="modal hidden"><div class="panel">
+    <h2>เครดิต</h2><p>เกมและภาพ Pixel Art สร้างขึ้นใหม่สำหรับ DREAMSCAPE Beta 1.1</p>
+    <p>เสียงประกอบเป็นเสียงสังเคราะห์ต้นฉบับของโปรเจกต์นี้</p><button id="creditsBack">กลับ</button>
+  </div></section>
+
+  <section id="endScreen" class="modal hidden"><div class="panel">
+    <h2 id="endTitle">ด่านสำเร็จ!</h2><p id="endText"></p>
+    <button id="nextLevel">ด่านถัดไป</button><button id="endMenu" class="secondary">กลับเมนู</button>
+  </div></section>
+
+  <section id="gameOverScreen" class="modal hidden"><div class="panel game-over-panel">
+    <h2>GAME OVER</h2><p>พลังแห่งความฝันหมดลงแล้ว แต่คุณยังกลับไปลองใหม่ได้</p>
+    <button id="restartLevel">ลองด่านนี้อีกครั้ง</button><button id="gameOverMenu" class="secondary">กลับเมนูหลัก</button>
+  </div></section>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>
