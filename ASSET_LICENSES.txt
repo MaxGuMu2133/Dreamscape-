@@ -1,0 +1,15 @@
+DREAMSCAPE Beta 1.0 CBT — Asset Notes
+
+Images:
+All PNG images in assets/images/ were generated specifically for this project using original procedural pixel-art drawing code. They are not copied from third-party games or artists.
+
+Audio:
+All WAV files in assets/audio/ are original synthesized tones and ambient music generated specifically for this project. No third-party samples are included.
+
+External optional CC0 resources (not bundled):
+Kenney Impact Sounds — https://kenney.nl/assets/impact-sounds
+Kenney Interface Sounds — https://kenney.nl/assets/interface-sounds
+Kenney Music Jingles — https://kenney.nl/assets/music-jingles
+
+Kenney's official support page states its asset-page downloads are CC0 / public domain:
+https://kenney.nl/support
